@@ -32,8 +32,8 @@
                                 <g>
                                     <rect class="day" x="0" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="30" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="75" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="90" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -114,12 +114,12 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="381.27694188039413" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="381.27694188039413" y="0" width="49.87884916746783" height="8" fill="#dd1100"/>
-                    <rect mask="url(#languages-bar)" x="431.15579104786195" y="0" width="15.020301853502925" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="446.1760929013649" y="0" width="8.887380051595612" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="455.0634729529605" y="0" width="4.171197484810978" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="459.2346704377715" y="0" width="0.765329562228556" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="381.29738306372275" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="381.29738306372275" y="0" width="49.86585893771285" height="8" fill="#dd1100"/>
+                    <rect mask="url(#languages-bar)" x="431.1632420014356" y="0" width="15.016451137952401" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="446.179693139388" y="0" width="8.88506546112857" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="455.06475860051654" y="0" width="4.1701111563453965" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="459.23486975686194" y="0" width="0.7651302431380483" height="8" fill="#b07219"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -142,7 +142,7 @@
                                 C
                             </div>
                             <small>
-                                <div>3.27%</div>
+                                <div>3.26%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -1227,6 +1227,11 @@
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                             <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-5.1, 9)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
