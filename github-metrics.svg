@@ -30,8 +30,8 @@
                         <div class="field calendar">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
                                 <g>
-                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -114,12 +114,12 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="381.29855099210704" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="381.29855099210704" y="0" width="49.86511894005677" height="8" fill="#dd1100"/>
-                    <rect mask="url(#languages-bar)" x="431.1636699321638" y="0" width="15.016228297337973" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="446.17989822950176" y="0" width="8.884933608840145" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="455.06483183834195" y="0" width="4.170049272873479" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="459.2348811112154" y="0" width="0.7651188887846175" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="381.30868496972346" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="381.30868496972346" y="0" width="49.858698067181486" height="8" fill="#dd1100"/>
+                    <rect mask="url(#languages-bar)" x="431.167383036905" y="0" width="15.014294735461197" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="446.18167777236613" y="0" width="8.88378954199702" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="455.06546731436316" y="0" width="4.169512317245298" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="459.2349796316085" y="0" width="0.7650203683915293" height="8" fill="#b07219"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -1200,6 +1200,11 @@
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                             <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
