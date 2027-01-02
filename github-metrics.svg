@@ -114,12 +114,12 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="381.41186297557954" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="381.41186297557954" y="0" width="49.79472753747049" height="8" fill="#dd1100"/>
-                    <rect mask="url(#languages-bar)" x="431.20659051305" y="0" width="14.992816671171788" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="446.1994071842218" y="0" width="8.872391315712074" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="455.0717984999339" y="0" width="4.1641626807343055" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="459.2359611806682" y="0" width="0.7640388193318294" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="381.42449312341694" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="381.42449312341694" y="0" width="49.786724869458055" height="8" fill="#dd1100"/>
+                    <rect mask="url(#languages-bar)" x="431.211217992875" y="0" width="14.9904071282277" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="446.2016251211027" y="0" width="8.870965405667228" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="455.07259052676994" y="0" width="4.163493444991252" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="459.2360839717612" y="0" width="0.763916028238834" height="8" fill="#b07219"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -1200,6 +1200,11 @@
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                             <g transform="translate(-6.8, 10)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-8.5, 11)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
